@@ -5,7 +5,7 @@
 
 
 _____
-## Ética y Deontología Profesional:
+### Ética y Deontología Profesional:
 Caso Práctico: 
 
 1) **Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.**
