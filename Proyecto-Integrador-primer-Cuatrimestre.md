@@ -10,7 +10,7 @@ Caso Práctico:
 
 1) **Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.**
 
-   * aca va la respuesta
+   * SI,se cometio un delito al divulgar y manipular (por parte del desarrollador) informacion sensible de las personas que confiaron en el dueño de la veterinaria, ya que sin el consentimiento de los mismos y de manera ilicita se divulgo ,de forma publica, datos privados de los dueños de las mascotas.
 
 2) **Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?**
 
@@ -22,7 +22,7 @@ Caso Práctico:
 
 4) **Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.**
 
-   * aca va la respuesta
+   * Para nosotros, los dueños de los animales quedan eximidos de toda responsabilidad ya que a ellos no se les informa de la creacion de la pagina web , sino que los responsables de forma directa es el Sr. Julián Almada ,quien no se encargada de pedir el consentimiento privado a sus clientes, y el propio desarrollador quien se encarga de manipular y subir datos personales de las personas a su pagina web.
 
 
 
