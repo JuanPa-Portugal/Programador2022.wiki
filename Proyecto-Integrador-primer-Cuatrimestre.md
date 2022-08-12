@@ -18,7 +18,7 @@ Caso Práctico:
 
 3) **Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?**
 
-   * aca va la respuesta 
+   * En primer lugar, realizaría una solicitud de eliminación de datos e imágenes expuestas; luego iniciaría la denunciaría mediante el tramite "Denuncia por incumplimiento Ley de Protección de Datos Personales" en la plataforma Tramites a Distancia (TAD) rellenando el formulario y presentando la documentación solicitada a la Dirección Nacional de Protección de Datos Personales porque es la agencia designada por el poder Judicial encargada de evaluar y tomar medidas administrativas necesarias. También podríamos hacerlo de manera presencial en Av. Pte. Julio A. Roca 710 - 2° piso Ciudad Autónoma de Buenos Aires.
 
 4) **Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.**
 
