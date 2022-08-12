@@ -14,7 +14,7 @@ Caso Práctico:
 
 2) **Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?**
 
-   * aca va la respuesta 
+   * Para nuestra opinion, las leyes afectadas son principalmente las que se encuentran en  la Ley 25326 referentemente a la proteccion de los datos; resaltando principalmente que los articulos 3,4,5,6,7 inc 3 , articulo 11 inciso 1 y articulo 21 inc 1. En sintesis estos articulos defienden la informacion personal , sensible , la licitud y el consentimiento de los ciudadanos frente a la manipulacion de datos personales e informacion sensible. 
 
 3) **Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?**
 
