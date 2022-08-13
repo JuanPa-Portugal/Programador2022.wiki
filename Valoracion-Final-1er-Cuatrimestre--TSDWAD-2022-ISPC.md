@@ -4,6 +4,12 @@
 
     :point_right:  [Retrospectivas](https://www.ideaboardz.com/for/Sprint%201/4599109)
 
+ :heavy_check_mark: Unificando como equipo  hubo buen ambiente y comunicacion entre los participantes, se noto el compromiso a la hora de enacarar cada sprint
+
+ :heavy_check_mark: mejorar en planificar de mejor manera los encuentros y aprovechar al maximo los tiempos
+
+ :heavy_check_mark: planteamos colaborar con pequeños tutoriales/desafios para mejorar en nuestras hard skills y soft skills, uso de alguna herramienta para mejor control de actividades
+
 
 _____
 ### Ética y Deontología Profesional:
