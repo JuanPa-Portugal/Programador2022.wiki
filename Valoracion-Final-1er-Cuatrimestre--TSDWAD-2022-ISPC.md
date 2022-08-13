@@ -1,4 +1,5 @@
-# Bienvendido a  Programador2022 
+<h1 align="center">Bienvendido a  Programador2022 </h1>
+
  * mediante este link podran ingresar a nuestra retrospectiva como equipo 
 
     :point_right:  [Retrospectivas](https://www.ideaboardz.com/for/Sprint%201/4599109)
